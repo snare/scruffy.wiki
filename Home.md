@@ -1,1 +1,1 @@
-Welcome to the scruffy wiki!
+There will be some documentation about Scruffy here some time soon.
